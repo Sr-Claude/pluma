@@ -461,7 +461,7 @@ python examples/03_agente_madrugador.py
 
 ## Licencia
 
-MIT © 2024 casromur
+MIT © 2024 Sr Claude
 
 ---
 
